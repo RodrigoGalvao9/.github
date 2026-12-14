@@ -1,0 +1,4 @@
+# Default owner for everything in this repository.
+# Note: CODEOWNERS is not inherited by other repositories; copy it into each
+# repository that should use it.
+* @RodrigoGalvao9

@@ -1,0 +1,34 @@
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking! Please read the README and search existing discussions and issues first, since your question may already be answered.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What would you like to know?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Links to docs you read, code you wrote, or errors you got. Remove any secrets first.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Project version or commit
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, runtime or language version, etc.
+    validations:
+      required: false
